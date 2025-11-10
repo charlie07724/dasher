@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Pablo Dash</title>
+  </head>
+  <body>
+    <div id="windowDiv">
+      <div id="levelSelectorDiv">
+        <button
+          id="moiPlaygroundButton"
+          class="levelButton"
+          onclick="moiPlaygroundButtonClicked()"
+        >
+          Moi Playground
+        </button>
+        <button
+          id="careeningCosmonautButton"
+          class="levelButton"
+          onclick="careeningCosmonautButtonClicked()"
+        >
+          Careening Cosmonaut
+        </button>
+        <button
+          id="fabulousZonkoidButton"
+          class="levelButton"
+          onclick="fabulousZonkoidButtonClicked()"
+        >
+          Fabulous Zonkoid
+        </button>
+        <button
+          id="skepticChamberButton"
+          class="levelButton"
+          onclick="skepticChamberButtonClicked()"
+        >
+          Skeptic Chamber
+        </button>
+
+        <button
+          id="teIkaAMauiButton"
+          class="levelButton"
+          onclick="teIkaAMauiButtonClicked()"
+        >
+          Te Ika-a-Maui
+        </button>
+      </div>
+      <div id="mainMenuDiv">
+        <button id="playGameButton" onclick="playButtonClicked()">
+          Play Game
+        </button>
+        <input class="cbox" id="shod" type="checkbox" />
+        <label for="shod" id="shodLabel">show hitbox on death</label>
+        <input class="cbox" id="noclip" type="checkbox" />
+        <label for="noclip" id="noclipLabel">bind noclip to N</label>
+        <input class="cbox" id="menuLoop" type="checkbox" unchecked />
+        <label for="menuLoop" id="menuLoopLabel">menu music</label>
+        <input id="tps" type="number" value="250" />
+        <label for="tps" id="tpsLabel">tps</label>
+        <!--<input id="fps" type="number" value="2" />
+        <label for="fps" id="fpsLabel">fpsr</label>-->
+        <button id="credits" onclick="creditsButtonClicked()">credits</button>
+      </div>
+
+      <canvas id="canvas"> </canvas>
+    </div>
+
+    <script src="classes.js"></script>
+    <script src="levels/moi playground"></script>
+    <script src="levels/careening cosmonaut.js"></script>
+    <script src="levels/fabulous zonkoid.js"></script>
+    <script src="levels/skeptic chamber.js"></script>
+    <script src="levels/te ika a maui.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
